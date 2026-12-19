@@ -1,0 +1,35 @@
+{
+    "name": "ahnhl/tiny-wsserver",
+    "description": "Lightweight single-file WebSocket server with SSL/TLS support",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "websocket",
+        "ws",
+        "wss",
+        "server",
+        "cli",
+        "realtime"
+    ],
+    "homepage": "https://github.com/ahnhl/tiny-wsserver",
+    "authors": [
+        {
+            "name": "ahnhl",
+            "homepage": "https://github.com/ahnhl"
+        }
+    ],
+    "require": {
+        "php": ">=5.6.0"
+    },
+    "suggest": {
+        "ext-openssl": "Required for SSL/TLS (wss://) connections",
+        "ext-pcntl": "Required for running in daemon mode",
+        "ext-posix": "Required for process management in daemon mode"
+    },
+    "autoload": {
+        "psr-4": {
+            "ahnhl\\TinyWsServer\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
